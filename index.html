@@ -10,211 +10,11 @@
 <meta content="Viktoriia Cherevko, Data Analyst" property="og:title"/>
 <meta content="Data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines." property="og:description"/>
 <meta content="https://viktoriiacherevko.github.io/" property="og:url"/>
-<meta content="https://viktoriiacherevko.github.io/photo.jpg" property="og:image"/>
+<meta content="https://viktoriiacherevko.github.io/assets/img/portrait.jpg" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&amp;family=Figtree:wght@400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
-<style>
-  :root {
-    /* Palette taken from the sunlit-plaster reference photo */
-    --plaster: #ead6ae;       /* page ground: warm sunlit wall */
-    --plaster-light: #f4e7c9; /* raised surfaces */
-    --sand: #c9a56e;          /* widget tan: lines, quiet fills */
-    --olive: #5b6431;         /* primary accent: olive leaf */
-    --olive-ink: #2c3017;     /* text */
-    --lemon: #e6c443;         /* highlight */
-    --terracotta: #a9512d;    /* rare emphasis: the dome */
-    --muted: #6f6645;
-
-    --display: "Cormorant", "Iowan Old Style", Georgia, serif;
-    --body: "Figtree", "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-
-    --wrap: 68rem;
-    --gutter: clamp(1.25rem, 5vw, 3rem);
-  }
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--plaster);
-    color: var(--olive-ink);
-    font-family: var(--body);
-    font-size: 1.0625rem;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  img { max-width: 100%; display: block; }
-  a { color: inherit; }
-  a:focus-visible, button:focus-visible {
-    outline: 2px solid var(--olive);
-    outline-offset: 3px;
-    border-radius: 4px;
-  }
-  h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.05; margin: 0; }
-  /* Cormorant defaults to old-style figures; stats read better with lining ones */
-  h1, h2, h3, .figure, .stats dd, .brand { font-variant-numeric: lining-nums; }
-  p { margin: 0; }
-
-  .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
-
-  /* Placeholder text: visibly unfinished on purpose */
-  .ph { color: var(--muted); }
-
-  /* ---------- Nav ---------- */
-  .nav {
-    position: sticky; top: 0; z-index: 10;
-    background: color-mix(in srgb, var(--plaster) 88%, transparent);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid color-mix(in srgb, var(--sand) 55%, transparent);
-  }
-  .nav .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; padding-block: 0.9rem; }
-  .brand { font-family: var(--display); font-size: 1.5rem; font-weight: 600; text-decoration: none; }
-  .nav ul { list-style: none; display: flex; gap: clamp(0.9rem, 2.5vw, 1.9rem); margin: 0; padding: 0; }
-  .nav li a { text-decoration: none; font-size: 0.95rem; font-weight: 500; white-space: nowrap; padding-block: 0.25rem; border-bottom: 2px solid transparent; }
-  .nav li a:hover { border-bottom-color: var(--lemon); }
-
-  /* ---------- Hero ---------- */
-  .hero { position: relative; overflow: hidden; }
-  .hero-grid {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
-    gap: clamp(2rem, 5vw, 4.5rem);
-    align-items: end;
-    padding-block: clamp(3.5rem, 9vw, 7rem) clamp(2.5rem, 6vw, 4rem);
-  }
-  .hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.6rem); letter-spacing: -0.015em; }
-  .hero .role { font-size: 1.125rem; font-weight: 600; color: var(--olive); margin-bottom: 1.25rem; }
-  .hero .intro { max-width: 34rem; margin-top: 1.5rem; font-size: 1.15rem; }
-
-  .links { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 2rem; padding: 0; list-style: none; }
-  .links a {
-    display: inline-block; text-decoration: none; font-weight: 600; font-size: 0.975rem;
-    padding: 0.7rem 1.2rem; border-radius: 999px;
-    border: 1.5px solid var(--olive-ink);
-  }
-  .links a:hover { background: var(--olive-ink); color: var(--plaster-light); }
-  .links .primary a { background: var(--olive); border-color: var(--olive); color: var(--plaster-light); }
-  .links .primary a:hover { background: var(--olive-ink); border-color: var(--olive-ink); }
-
-  .portrait {
-    width: 100%; height: auto;
-    aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%;
-    border-radius: 12rem 12rem 1.25rem 1.25rem; /* arch, like a window in the wall */
-    background: var(--sand);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-  }
-
-  /* ---------- Stat row ---------- */
-  .stats { border-block: 1px solid var(--sand); }
-  .stats dl { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; }
-  .stats div { padding: 1.75rem 1.25rem 1.5rem 0; }
-  .stats div + div { padding-left: 1.5rem; border-left: 1px solid var(--sand); }
-  .stats dt { font-size: 0.925rem; color: var(--muted); order: 2; }
-  .stats dd { margin: 0; font-family: var(--display); font-size: clamp(2.4rem, 5vw, 3.6rem); font-weight: 600; line-height: 1; }
-  .stats div { display: flex; flex-direction: column; gap: 0.45rem; }
-
-  /* ---------- Sections ---------- */
-  .section { padding-block: clamp(3.5rem, 8vw, 6rem); }
-  .section > .wrap > h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 0.6rem; }
-  .section .lede { max-width: 38rem; margin-bottom: 2.5rem; }
-
-  /* Work: three cases, stat on the left, story on the right */
-  .cases { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--sand); }
-  .case {
-    display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 3rem);
-    padding-block: 2.25rem; border-bottom: 1px solid var(--sand);
-  }
-  .case .figure { font-family: var(--display); font-size: clamp(3rem, 6vw, 4.5rem); font-weight: 600; line-height: 0.95; color: var(--olive); }
-  .case .figure small { display: block; font-family: var(--body); font-size: 0.925rem; font-weight: 400; color: var(--muted); line-height: 1.4; margin-top: 0.6rem; }
-  .case h3 { font-size: 1.9rem; }
-  .case .meta { font-size: 0.925rem; color: var(--muted); margin: 0.35rem 0 0.9rem; }
-  .case p.body { max-width: 40rem; }
-  .also { margin-top: 1.5rem; max-width: 44rem; }
-
-  /* Feature: one investigation on a darker olive band */
-  .feature { background: var(--olive-ink); color: var(--plaster-light); }
-  .feature .meta { color: #cdbf95; margin-top: 0.6rem; }
-  .feature .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
-  .feature h2 { font-size: clamp(2.4rem, 5.4vw, 3.8rem); }
-  .feature .figure { font-family: var(--display); font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 600; line-height: 0.9; color: var(--lemon); margin-bottom: 1rem; }
-  .feature .story { max-width: 30rem; font-size: 1.15rem; }
-
-  /* Experience: a real sequence, so it gets a timeline */
-  .timeline { list-style: none; margin: 0; padding: 0; }
-  .timeline li {
-    display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: clamp(1rem, 4vw, 3rem);
-    padding-block: 1.4rem; border-top: 1px solid var(--sand);
-  }
-  .timeline li:last-child { border-bottom: 1px solid var(--sand); }
-  .timeline .when { font-weight: 600; color: var(--olive); }
-  .timeline h3 { font-size: 1.65rem; }
-  .timeline .org { color: var(--muted); margin-top: 0.2rem; }
-
-  .timeline .body { max-width: 42rem; }
-  .timeline .ph { color: var(--muted); font-weight: 400; }
-  .subhead { font-size: 1.9rem; margin: 3rem 0 1rem; }
-  .section > .wrap > h2 + ul, .section > .wrap > h2 + ol { margin-top: 2rem; }
-  .case h3 + .body { margin-top: 0.7rem; }
-
-  /* Skills */
-  .skills { list-style: none; display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 2.5rem 0 0; padding: 0; }
-  .skills li { padding: 0.4rem 0.95rem; border-radius: 999px; background: var(--plaster-light); border: 1px solid var(--sand); font-size: 0.95rem; font-weight: 500; }
-
-  /* Contact */
-  .contact { background: var(--plaster-light); border-top: 1px solid var(--sand); }
-  .contact h2 { font-size: clamp(2.6rem, 7vw, 5rem); }
-  .contact ul { list-style: none; margin: 2.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(1.5rem, 4vw, 3rem); max-width: 46rem; }
-  .contact li { border-top: 1px solid var(--sand); }
-  .contact li a { display: flex; justify-content: space-between; gap: 1rem; padding: 1rem 0; text-decoration: none; font-weight: 600; }
-  .contact li a span { font-weight: 400; color: var(--muted); }
-  .contact li a:hover { color: var(--terracotta); }
-
-  footer { padding-block: 1.75rem; font-size: 0.875rem; color: var(--muted); background: var(--plaster-light); }
-
-  /* ---------- Small screens ---------- */
-  @media (max-width: 52rem) {
-    .hero-grid { grid-template-columns: 1fr; align-items: start; }
-    .nav .wrap { flex-direction: column; gap: 0.35rem; }
-    .brand { white-space: nowrap; }
-    .nav ul { gap: 0.8rem; width: 100%; }
-    .nav li a { font-size: 0.85rem; }
-    .portrait { max-width: 18rem; }
-    .stats dl { grid-template-columns: repeat(2, 1fr); }
-    .stats div:nth-child(3) { padding-left: 0; border-left: 0; }
-    .stats div:nth-child(n+3) { border-top: 1px solid var(--sand); }
-    .case, .timeline li { grid-template-columns: 1fr; gap: 0.75rem; }
-    .feature .wrap, .contact ul { grid-template-columns: 1fr; align-items: start; }
-  }
-
-  /* Language switch */
-  .lang { display: flex; gap: 0.15rem; flex: none; }
-  .lang button { font: 600 0.8rem var(--body); letter-spacing: 0.02em; color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 0.3rem 0.55rem; cursor: pointer; }
-  .lang button:hover { color: var(--olive-ink); }
-  .lang button[aria-pressed="true"] { background: var(--olive-ink); color: var(--plaster-light); }
-  .nav .wrap { align-items: center; }
-  .nav nav { margin-left: auto; }
-  @media (max-width: 52rem) { .lang { position: absolute; top: 0.85rem; right: var(--gutter); } .nav .wrap { position: relative; align-items: flex-start; } .nav nav { margin-left: 0; } }
-
-  /* Keep the first screen whole on any device and in any language */
-  .hero-grid { align-items: center; padding-block: clamp(1.75rem, 6vh, 5rem) clamp(1.5rem, 4vh, 3rem); }
-  .hero h1 { font-size: clamp(2.1rem, min(5.2vw, 7.4vh), 4.6rem); overflow-wrap: break-word; }
-  .hero .role { margin-bottom: 0.8rem; }
-  .hero .intro { margin-top: 1.1rem; font-size: clamp(1rem, min(1.25vw, 2.2vh), 1.15rem); }
-  .links { margin-top: 1.4rem; }
-  .portrait { width: auto; max-width: 100%; max-height: min(58vh, 34rem); justify-self: end; }
-  @media (max-width: 52rem) {
-    .hero h1 { font-size: clamp(2rem, 8.5vw, 3rem); }
-    .hero .intro { font-size: 1.05rem; }
-    .portrait { justify-self: start; max-height: 22rem; }
-    .nav ul { flex-wrap: wrap; row-gap: 0.1rem; overflow-x: visible; }
-    .stats dd { font-size: 2.2rem; }
-  }
-</style>
+<link href="css/styles.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="nav">
@@ -241,14 +41,14 @@
 <h1 data-i18n="t7">I find what changes the decision, then I ship it</h1>
 <p class="intro" data-i18n="t8">I'm a data analyst in iGaming. VIP, CRM and outbound teams at more than a dozen casino brands on three platforms come to me with three kinds of questions: did it work, why don't these numbers match, and what do we do next. I answer them, and then I build the answer into something they can open every morning: a Tableau report, a data mart or a Slack alert.</p>
 <ul class="links">
-<li class="primary"><a data-i18n="t9" download="" href="Viktoriia_Cherevko_CV.pdf">Download CV</a></li>
+<li class="primary"><a data-i18n="t9" download="" href="assets/cv/Viktoriia_Cherevko_CV.pdf">Download CV</a></li>
 <li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" rel="noopener" target="_blank">LinkedIn</a></li>
 <li><a href="https://github.com/ViktoriiaCherevko" rel="noopener" target="_blank">GitHub</a></li>
 </ul>
 </div>
-<img alt="Viktoriia Cherevko" class="portrait" height="854" src="photo.jpg" width="683"/>
+<img alt="Viktoriia Cherevko" class="portrait" height="854" src="assets/img/portrait.jpg" width="683"/>
 </div>
-<div class="wrap" style="position:relative">
+<div class="wrap stats-wrap">
 <div class="stats">
 <dl>
 <div><dd>12+</dd><dt data-i18n="t13">brands on 3 platforms</dt></div>
@@ -314,7 +114,7 @@
 </div>
 </section>
 <!-- EXPERIENCE + EDUCATION + SKILLS -->
-<section class="section" id="experience" style="padding-top:0">
+<section class="section section--flush-top" id="experience">
 <div class="wrap">
 <h2 data-i18n="t43">Experience</h2>
 <ol class="timeline">
@@ -336,7 +136,7 @@
 <section class="section contact" id="contact">
 <div class="wrap">
 <h2 data-i18n="t66">Get in touch</h2>
-<p data-i18n="t67" style="margin-top:1rem;max-width:34rem">Open to data analyst and analytics engineer roles in iGaming, remote or with relocation.</p>
+<p class="contact-lede" data-i18n="t67">Open to data analyst and analytics engineer roles in iGaming, remote or with relocation.</p>
 <ul>
 <li><a href="mailto:vicktoria.cherevko@gmail.com">Email <span>vicktoria.cherevko@gmail.com</span></a></li>
 <li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" rel="noopener" target="_blank">LinkedIn <span>viktoriia-cherevko</span></a></li>
@@ -348,32 +148,7 @@
 <footer>
 <div class="wrap">© 2026 Viktoriia Cherevko</div>
 </footer>
-<script>
-(function () {
-  var T = {"uk": {"t1": "Кейси", "t2": "Аналіз", "t3": "Інженерія", "t4": "Досвід", "t5": "Контакти", "t6": "Аналітик даних", "t7": "Знаходжу те, що змінює рішення, і впроваджую це", "t8": "Я аналітик даних в iGaming. VIP-, CRM- та outbound-команди понад десятка казино-брендів на трьох платформах приходять до мене з трьома типами питань: чи спрацювало, чому не сходяться цифри і що робити далі. Я відповідаю на них, а потім перетворюю відповідь на те, що команда відкриває щоранку: звіт у Tableau, вітрину даних або алерт у Slack.", "t9": "Завантажити CV", "t13": "брендів на 3 платформах", "t15": "розрив у депозитах у звітності, причину знайдено за день", "t16": "70%+", "t17": "швидше оновлюються звіти", "t19": "автоматичних алертів у продакшені", "t20": "Вибрані кейси", "t21": "гравців грали менше, поки середні зростали", "t22": "Чи спрацювало промо?", "t23": "CRM-команда хотіла зрозуміти, чи дало результат сезонне промо. За середніми показниками все виглядало як успіх, але медіана показувала протилежне. Я розділила гравців і побачила, що 53% з них під час промо грали менше, а все зростання забезпечила решта. Один сегмент відгукнувся значно краще за інших, і лише кожен п'ятий гравець відіграв бонус до кінця. За підсумками я запропонувала CRM-команді конкретні зміни до умов відіграшу та таргетингу наступної кампанії.", "t24": "середня ставка під час турніру", "t25": "Для чого потрібен турнір", "t26": "Потрібно було оцінити, що турнір дав бізнесу. Перше, що спадає на думку, це порівняти три місяці до турніру з місяцем самого турніру, але такі періоди непорівнянні й дають оманливі цифри. Я перебудувала аналіз на середньомісячні значення, і висновки змінилися. Ті самі гравці підняли середню ставку на 53%, а 48 із топ-50 учасників уже були нашими гравцями. Моя порада команді: оцінювати турніри як інструмент утримання, а не залучення.", "t27": "від заявки до виправленої історії", "t28": "Чому два звіти не сходяться", "t29": "Bonus cost в одному з наших звітів не збігався з фінансовими цифрами. За день я знайшла обидві причини, виправила розрахунок і перерахувала всю історію, після чого цифри зійшлися по кожному бренду. Іншого разу два звіти розходилися по NGR. Там усе звелося до двох визначень однієї метрики, тож я домовилася з бізнесом про одне.", "t30": "Розрив у 38%, причину знайдено за день", "t31": "Звірка депозитів, 2026", "t33": "Звіт показував на 38% менше депозитів, ніж сама платформа. Причину я знайшла того ж дня: фільтр тестових користувачів був надто широким і відсікав реальних гравців.", "t34": "Інженерна частина", "t35": "AI-асистент", "t36": "Я відповідаю за retention-частину семантичного шару, на якому працює AI-асистент компанії. Визначаю, як рахується кожна метрика, погоджую це з бізнесом і перетворюю на семантичні моделі Snowflake, щоб менеджер міг поставити питання й отримати відповідь, не чекаючи на аналітика.", "t37": "Алерти", "t38": "Веду 30+ автоматичних алертів для VIP- та outbound-команд на Airflow і Snowflake.", "t39": "Пайплайни", "t40": "Значно прискорила оновлення кількох звітів, кожен щонайменше на 70%.", "t41": "Звітність", "t42": "Перевела три ключові звіти на сховище даних.", "t43": "Досвід", "t44": "з 2025 року", "t45": "Аналітик даних", "t46": "Мультибрендовий iGaming-оператор. Retention-, VIP- та CRM-аналітика на Snowflake, Airflow і Tableau.", "t47": "2024–2025", "t48": "Міжнародна компанія у сфері беттингу та гемблінгу", "t49": "Освіта", "t50": "НТУ «Дніпровська політехніка»", "t51": "Магістерський ступінь.", "t53": "Курс Data Analytics Pro, перше місце в групі.", "t55": "Пройшла курси з аналітики даних.", "t66": "Напишіть мені", "t67": "Відкрита до позицій data analyst та analytics engineer в iGaming, віддалено або з релокацією.", "day": "1 день"}, "pl": {"t1": "Projekty", "t2": "Analiza", "t3": "Inżynieria", "t4": "Doświadczenie", "t5": "Kontakt", "t6": "Analityczka danych", "t7": "Znajduję to, co zmienia decyzję, a potem to wdrażam", "t8": "Jestem analityczką danych w iGamingu. Zespoły VIP, CRM i outbound z kilkunastu marek kasynowych na trzech platformach przychodzą do mnie z trzema rodzajami pytań: czy to zadziałało, dlaczego liczby się nie zgadzają i co robimy dalej. Odpowiadam na nie, a potem zamieniam odpowiedź w coś, co zespół otwiera każdego ranka: raport w Tableau, data mart albo alert na Slacku.", "t9": "Pobierz CV", "t13": "marek na 3 platformach", "t15": "luka w raportowanych depozytach, przyczyna znaleziona w jeden dzień", "t16": "70%+", "t17": "szybsze odświeżanie raportów", "t19": "automatycznych alertów na produkcji", "t20": "Wybrane case'y", "t21": "graczy grało mniej, choć średnie rosły", "t22": "Czy promocja zadziałała?", "t23": "Zespół CRM chciał wiedzieć, czy sezonowa promocja przyniosła efekt. Średnie wyglądały jak sukces, ale mediana pokazywała coś odwrotnego. Podzieliłam graczy i okazało się, że 53% z nich grało w czasie promocji mniej, a cały wzrost pochodził od pozostałych. Jeden segment zareagował znacznie lepiej niż inne, a tylko co piąty gracz obrócił bonus do końca. Na tej podstawie zaproponowałam zespołowi CRM konkretne zmiany w warunkach obrotu i targetowaniu kolejnej kampanii.", "t24": "średnia stawka w czasie turnieju", "t25": "Do czego służy turniej", "t26": "Trzeba było ocenić, co turniej dał biznesowi. Pierwszy pomysł to porównać trzy miesiące przed turniejem z miesiącem turnieju, ale takie okresy są nieporównywalne i dają mylące liczby. Przebudowałam analizę na średnie miesięczne i wnioski się zmieniły. Ci sami gracze podnieśli średnią stawkę o 53%, a 48 z 50 najlepszych uczestników było już naszymi graczami. Poradziłam zespołowi, żeby oceniał turnieje jako narzędzie retencji, a nie pozyskiwania graczy.", "t27": "od zgłoszenia do poprawionej historii", "t28": "Dlaczego dwa raporty się różnią", "t29": "Koszt bonusów w jednym z naszych raportów nie zgadzał się z liczbami finansów. W ciągu dnia znalazłam obie przyczyny, poprawiłam obliczenia i przeliczyłam całą historię, po czym liczby zgodziły się dla każdej marki. Innym razem dwa raporty różniły się w NGR. Okazało się, że to dwie definicje tej samej metryki, więc uzgodniłam z biznesem jedną.", "t30": "Luka 38%, przyczyna znaleziona w jeden dzień", "t31": "Rekoncyliacja depozytów, 2026", "t33": "Raport pokazywał o 38% mniej depozytów niż sama platforma. Przyczynę znalazłam tego samego dnia: filtr użytkowników testowych był zbyt szeroki i odcinał prawdziwych graczy.", "t34": "Od strony inżynierskiej", "t35": "Asystent AI", "t36": "Odpowiadam za część retencyjną warstwy semantycznej, na której działa firmowy asystent AI. Definiuję sposób liczenia każdej metryki, uzgadniam go z biznesem i zamieniam w modele semantyczne Snowflake, żeby menedżer mógł zadać pytanie i dostać odpowiedź bez czekania na analityka.", "t37": "Alerty", "t38": "Prowadzę ponad 30 automatycznych alertów dla zespołów VIP i outbound na Airflow i Snowflake.", "t39": "Pipeline'y", "t40": "Znacznie przyspieszyłam odświeżanie kilku raportów, każdego o co najmniej 70%.", "t41": "Raportowanie", "t42": "Przeniosłam trzy kluczowe raporty do hurtowni danych.", "t43": "Doświadczenie", "t44": "od 2025", "t45": "Analityczka danych", "t46": "Wielomarkowy operator iGaming. Analityka retencji, VIP i CRM na Snowflake, Airflow i Tableau.", "t47": "2024–2025", "t48": "Międzynarodowa firma bukmacherska i gamingowa", "t49": "Wykształcenie", "t50": "Dnipro University of Technology", "t51": "Tytuł magistra.", "t53": "Kurs Data Analytics Pro, pierwsze miejsce w grupie.", "t55": "Ukończone kursy z analityki danych.", "t66": "Napisz do mnie", "t67": "Jestem otwarta na stanowiska data analyst i analytics engineer w iGamingu, zdalnie lub z relokacją.", "day": "1 dzień"}, "de": {"t1": "Projekte", "t2": "Analyse", "t3": "Engineering", "t4": "Erfahrung", "t5": "Kontakt", "t6": "Data Analyst", "t7": "Ich finde, was die Entscheidung ändert, und bringe es in Produktion", "t8": "Ich bin Datenanalystin im iGaming. VIP-, CRM- und Outbound-Teams von mehr als einem Dutzend Casino-Marken auf drei Plattformen kommen mit drei Arten von Fragen zu mir: Hat es funktioniert, warum stimmen die Zahlen nicht überein und was machen wir als Nächstes. Ich beantworte sie und baue die Antwort dann in etwas ein, das das Team jeden Morgen öffnet: einen Tableau-Report, einen Data Mart oder einen Slack-Alert.", "t9": "CV herunterladen", "t13": "Marken auf 3 Plattformen", "t15": "Lücke bei den Einzahlungen im Reporting, Ursache an einem Tag gefunden", "t16": "70%+", "t17": "schnellere Report-Aktualisierung", "t19": "automatisierte Alerts in Produktion", "t20": "Ausgewählte Projekte", "t21": "der Spieler spielten weniger, während die Durchschnittswerte stiegen", "t22": "Hat die Promo funktioniert?", "t23": "Das CRM-Team wollte wissen, ob die saisonale Promo etwas gebracht hat. Nach den Durchschnittswerten sah alles nach einem Erfolg aus, der Median zeigte aber das Gegenteil. Ich habe die Spieler aufgeteilt und gesehen, dass 53 % von ihnen während der Promo weniger gespielt hatten und das gesamte Wachstum vom Rest kam. Ein Segment reagierte deutlich besser als die anderen, und nur jeder fünfte Spieler setzte den Bonus vollständig um. Daraus habe ich dem CRM-Team konkrete Änderungen an Umsatzbedingungen und Targeting für die nächste Kampagne vorgeschlagen.", "t24": "durchschnittlicher Einsatz während des Turniers", "t25": "Wofür ein Turnier gut ist", "t26": "Es ging darum zu bewerten, was das Turnier dem Geschäft gebracht hat. Naheliegend wäre, drei Monate vor dem Turnier mit dem Turniermonat zu vergleichen, aber solche Zeiträume sind nicht vergleichbar und liefern irreführende Zahlen. Ich habe die Analyse auf Monatsdurchschnitte umgebaut, und die Schlussfolgerungen änderten sich. Dieselben Spieler erhöhten ihren durchschnittlichen Einsatz um 53 %, und 48 der Top-50-Teilnehmer waren bereits unsere Spieler. Mein Rat an das Team: Turniere als Instrument für Retention bewerten, nicht für Neukundengewinnung.", "t27": "vom Ticket bis zur korrigierten Historie", "t28": "Warum zwei Reports nicht übereinstimmen", "t29": "Die Bonuskosten in einem unserer Reports passten nicht zu den Finanzzahlen. Innerhalb eines Tages hatte ich beide Ursachen gefunden, die Berechnung korrigiert und die gesamte Historie neu berechnet, danach stimmten die Zahlen für jede Marke. Ein anderes Mal wichen zwei Reports beim NGR voneinander ab. Dahinter steckten zwei Definitionen derselben Kennzahl, also habe ich mit den Fachbereichen eine einzige abgestimmt.", "t30": "38 % Lücke, Ursache an einem Tag gefunden", "t31": "Abgleich der Einzahlungen, 2026", "t33": "Ein Report zeigte 38 % weniger Einzahlungen als die Plattform selbst. Die Ursache fand ich noch am selben Tag: Ein Filter für Testnutzer war zu breit und schloss echte Spieler aus.", "t34": "Die Engineering-Seite", "t35": "KI-Assistent", "t36": "Ich verantworte den Retention-Teil der semantischen Schicht hinter dem KI-Assistenten des Unternehmens. Ich lege fest, wie jede Kennzahl berechnet wird, stimme das mit den Fachbereichen ab und überführe es in semantische Modelle in Snowflake, damit ein Manager eine Frage stellen und eine Antwort bekommen kann, ohne auf einen Analysten zu warten.", "t37": "Alerts", "t38": "Ich betreibe über 30 automatisierte Alerts für VIP- und Outbound-Teams auf Airflow und Snowflake.", "t39": "Pipelines", "t40": "Ich habe die Aktualisierung mehrerer Reports deutlich beschleunigt, jeweils um mindestens 70 %.", "t41": "Reporting", "t42": "Ich habe drei zentrale Reports ins Data Warehouse überführt.", "t43": "Erfahrung", "t44": "seit 2025", "t45": "Data Analyst", "t46": "iGaming-Betreiber mit mehreren Marken. Retention-, VIP- und CRM-Analytik auf Snowflake, Airflow und Tableau.", "t47": "2024–2025", "t48": "Internationales Wett- und Glücksspielunternehmen", "t49": "Ausbildung", "t50": "Dnipro University of Technology", "t51": "Masterabschluss.", "t53": "Kurs Data Analytics Pro, als Beste der Gruppe abgeschlossen.", "t55": "Kurse in Datenanalyse absolviert.", "t66": "Kontakt aufnehmen", "t67": "Offen für Positionen als Data Analyst und Analytics Engineer im iGaming, remote oder mit Relocation.", "day": "1 Tag"}};
-  var nodes = document.querySelectorAll('[data-i18n]');
-  var EN = {};
-  nodes.forEach(function (n) { EN[n.dataset.i18n] = n.textContent; });
-  var buttons = document.querySelectorAll('.lang button');
-  function apply(lang) {
-    if (lang !== 'en' && !T[lang]) lang = 'en';
-    nodes.forEach(function (n) {
-      var k = n.dataset.i18n;
-      n.textContent = lang === 'en' ? EN[k] : (T[lang][k] || EN[k]);
-    });
-    document.documentElement.lang = lang;
-    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
-  }
-  buttons.forEach(function (b) {
-    b.addEventListener('click', function () {
-      apply(b.dataset.lang);
-      try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
-    });
-  });
-  var start = new URLSearchParams(location.search).get('lang');
-  if (!start) { try { start = localStorage.getItem('lang'); } catch (e) {} }
-  if (start && start !== 'en') apply(start);
-})();
-</script>
+<script defer src="js/translations.js"></script>
+<script defer src="js/main.js"></script>
 </body>
 </html>
