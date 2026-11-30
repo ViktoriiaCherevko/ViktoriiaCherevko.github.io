@@ -1,18 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Viktoriia Cherevko, Data Analyst</title>
-<meta name="description" content="Viktoriia Cherevko, data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Viktoriia Cherevko, Data Analyst">
-<meta property="og:description" content="Data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines.">
-<meta property="og:url" content="https://viktoriiacherevko.github.io/">
-<meta property="og:image" content="https://viktoriiacherevko.github.io/photo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<meta content="Viktoriia Cherevko, data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines." name="description"/>
+<meta content="website" property="og:type"/>
+<meta content="Viktoriia Cherevko, Data Analyst" property="og:title"/>
+<meta content="Data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines." property="og:description"/>
+<meta content="https://viktoriiacherevko.github.io/" property="og:url"/>
+<meta content="https://viktoriiacherevko.github.io/photo.jpg" property="og:image"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&amp;family=Figtree:wght@400;500;600&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root {
     /* Palette taken from the sunlit-plaster reference photo */
@@ -26,7 +27,7 @@
     --muted: #6f6645;
 
     --display: "Cormorant", "Iowan Old Style", Georgia, serif;
-    --body: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --body: "Figtree", "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
 
     --wrap: 68rem;
     --gutter: clamp(1.25rem, 5vw, 3rem);
@@ -189,152 +190,175 @@
     .case, .timeline li { grid-template-columns: 1fr; gap: 0.75rem; }
     .feature .wrap, .contact ul { grid-template-columns: 1fr; align-items: start; }
   }
+
+  /* Language switch */
+  .lang { display: flex; gap: 0.15rem; flex: none; }
+  .lang button { font: 600 0.8rem var(--body); letter-spacing: 0.02em; color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 0.3rem 0.55rem; cursor: pointer; }
+  .lang button:hover { color: var(--olive-ink); }
+  .lang button[aria-pressed="true"] { background: var(--olive-ink); color: var(--plaster-light); }
+  .nav .wrap { align-items: center; }
+  .nav nav { margin-left: auto; }
+  @media (max-width: 52rem) { .lang { position: absolute; top: 0.85rem; right: var(--gutter); } .nav .wrap { position: relative; align-items: flex-start; } .nav nav { margin-left: 0; } }
 </style>
 </head>
 <body>
-
 <header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Viktoriia Cherevko</a>
-    <nav aria-label="Sections">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#analysis">Analysis</a></li>
-        <li><a href="#engineering">Engineering</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
+<div class="wrap">
+<a class="brand" href="#top">Viktoriia Cherevko</a>
+<nav aria-label="Sections">
+<ul>
+<li><a data-i18n="t1" href="#work">Work</a></li>
+<li><a data-i18n="t2" href="#analysis">Analysis</a></li>
+<li><a data-i18n="t3" href="#engineering">Engineering</a></li>
+<li><a data-i18n="t4" href="#experience">Experience</a></li>
+<li><a data-i18n="t5" href="#contact">Contact</a></li>
+</ul>
+</nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="uk">UA</button><button type="button" data-lang="pl">PL</button><button type="button" data-lang="de">DE</button></div>
+</div>
 </header>
-
 <main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="role">Data Analyst</p>
-        <h1>I find what changes the decision, then I ship it</h1>
-        <p class="intro">I'm a data analyst in iGaming. VIP, CRM and outbound teams at more than a dozen casino brands on three platforms come to me with three kinds of questions: did it work, why don't these numbers match, and what do we do next. I answer them, and then I build the answer into something they can open every morning: a Tableau report, a data mart or a Slack alert.</p>
-        <ul class="links">
-          <li class="primary"><a href="Viktoriia_Cherevko_CV.pdf" download>Download CV</a></li>
-          <li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/ViktoriiaCherevko" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-      </div>
-      <img class="portrait" src="photo.jpg" alt="Viktoriia Cherevko" width="683" height="854">
-    </div>
-
-    <div class="wrap" style="position:relative">
-      <div class="stats">
-        <dl>
-          <div><dd>12+</dd><dt>brands on 3 platforms</dt></div>
-          <div><dd>38%</dd><dt>gap in reported deposits, traced in a day</dt></div>
-          <div><dd>15 min</dd><dt>report refresh, down from 2 hours</dt></div>
-          <div><dd>30+</dd><dt>automated alerts in production</dt></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-
-  <!-- SELECTED WORK -->
-  <section class="section" id="work">
-    <div class="wrap">
-      <h2>Selected work</h2>
-      <ul class="cases">
-        <li class="case">
-          <p class="figure">53%<small>of players played less while the averages went up</small></p>
-          <div>
-            <h3>Did the promo work?</h3>
-            <p class="body">The averages said our seasonal promo was a win, and the median said otherwise. When I split the players, 53% of them had played less during the promo and all the growth came from the rest. One segment responded far better than the others, and only one player in five wagered the bonus through to the end. The CRM team got specific changes to wagering terms and targeting for the next campaign.</p>
-          </div>
-        </li>
-        <li class="case">
-          <p class="figure">+53%<small>average bet during the tournament</small></p>
-          <div>
-            <h3>What a tournament is for</h3>
-            <p class="body">The obvious comparison, three months before against one month of tournament, gave misleading numbers. I rebuilt it on monthly averages and the conclusions changed. The same players raised their average bet by 53%, and 48 of the top 50 were players we already had. My advice to the team was to judge tournaments as a retention tool.</p>
-          </div>
-        </li>
-        <li class="case">
-          <p class="figure">1 day<small>from ticket to corrected history</small></p>
-          <div>
-            <h3>Why two reports disagree</h3>
-            <p class="body">Bonus cost in one of our reports didn't match the finance numbers. Within a day I had found both causes, fixed the calculation and recalculated the full history, and the figures matched for every brand. Another time two reports disagreed on NGR. That one came down to two definitions of the same metric, so I got the business to agree on one.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- FEATURED ANALYSIS -->
-  <section class="section feature" id="analysis">
-    <div class="wrap">
-      <div>
-        <h2>A 38% gap, traced in one day</h2>
-        <p class="meta">Deposit reconciliation, 2026</p>
-      </div>
-      <div>
-        <p class="figure">38%</p>
-        <p class="story">A report was showing 38% fewer deposits than the platform itself. I found the cause the same day: a test-user filter was too broad and was cutting out real players.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ENGINEERING -->
-  <section class="section" id="engineering">
-    <div class="wrap">
-      <h2>The engineering side</h2>
-      <ul class="timeline">
-        <li><p class="when">AI assistant</p><p class="body">I own the retention part of the semantic layer behind the company's AI assistant. I define how each metric is calculated, agree it with the business and turn it into Snowflake semantic models, so a manager can ask a question and get an answer without waiting for an analyst.</p></li>
-        <li><p class="when">Alerts</p><p class="body">I run 30+ automated alerts for VIP and outbound teams on Airflow and Snowflake.</p></li>
-        <li><p class="when">Pipelines</p><p class="body">I cut one report's refresh from two hours to 15 minutes and another's by 70%, and found a bug that was double-counting deposits while I was in there.</p></li>
-        <li><p class="when">Reporting</p><p class="body">I moved three core reports onto the data warehouse.</p></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE + EDUCATION + SKILLS -->
-  <section class="section" id="experience" style="padding-top:0">
-    <div class="wrap">
-      <h2>Experience</h2>
-      <ol class="timeline">
-        <li><p class="when">2025 to now</p><div><h3>Data Analyst</h3><p class="org">Multi-brand iGaming operator. Retention, VIP and CRM analytics on Snowflake, Airflow and Tableau.</p></div></li>
-        <li><p class="when">2024 to 2025</p><div><h3>International betting and gaming company</h3></div></li>
-      </ol>
-
-      <h3 class="subhead">Education</h3>
-      <ul class="timeline">
-        <li><p class="when">Dnipro University of Technology</p><p class="body">Master's degree.</p></li>
-        <li><p class="when">Hillel IT School</p><p class="body">Data Analytics Pro course, finished first in my group.</p></li>
-        <li><p class="when">DataCamp</p><p class="body">Worked through the data analytics courses.</p></li>
-      </ul>
-
-      <ul class="skills" aria-label="Skills">
-        <li>SQL</li><li>Snowflake</li><li>Apache Airflow</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Git</li><li>Customer.io</li><li>Jira</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="section contact" id="contact">
-    <div class="wrap">
-      <h2>Get in touch</h2>
-      <p style="margin-top:1rem;max-width:34rem">Open to data analyst and analytics engineer roles in iGaming, remote or with relocation.</p>
-      <ul>
-        <li><a href="mailto:vicktoria.cherevko@gmail.com">Email <span>vicktoria.cherevko@gmail.com</span></a></li>
-        <li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" target="_blank" rel="noopener">LinkedIn <span>viktoriia-cherevko</span></a></li>
-        <li><a href="https://github.com/ViktoriiaCherevko" target="_blank" rel="noopener">GitHub <span>ViktoriiaCherevko</span></a></li>
-      </ul>
-    </div>
-  </section>
-
+<!-- HERO -->
+<section class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="role" data-i18n="t6">Data Analyst</p>
+<h1 data-i18n="t7">I find what changes the decision, then I ship it</h1>
+<p class="intro" data-i18n="t8">I'm a data analyst in iGaming. VIP, CRM and outbound teams at more than a dozen casino brands on three platforms come to me with three kinds of questions: did it work, why don't these numbers match, and what do we do next. I answer them, and then I build the answer into something they can open every morning: a Tableau report, a data mart or a Slack alert.</p>
+<ul class="links">
+<li class="primary"><a data-i18n="t9" download="" href="Viktoriia_Cherevko_CV.pdf">Download CV</a></li>
+<li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" rel="noopener" target="_blank">LinkedIn</a></li>
+<li><a href="https://github.com/ViktoriiaCherevko" rel="noopener" target="_blank">GitHub</a></li>
+</ul>
+</div>
+<img alt="Viktoriia Cherevko" class="portrait" height="854" src="photo.jpg" width="683"/>
+</div>
+<div class="wrap" style="position:relative">
+<div class="stats">
+<dl>
+<div><dd>12+</dd><dt data-i18n="t13">brands on 3 platforms</dt></div>
+<div><dd>38%</dd><dt data-i18n="t15">gap in reported deposits, traced in a day</dt></div>
+<div><dd data-i18n="t16">15 min</dd><dt data-i18n="t17">report refresh, down from 2 hours</dt></div>
+<div><dd>30+</dd><dt data-i18n="t19">automated alerts in production</dt></div>
+</dl>
+</div>
+</div>
+</section>
+<!-- SELECTED WORK -->
+<section class="section" id="work">
+<div class="wrap">
+<h2 data-i18n="t20">Selected work</h2>
+<ul class="cases">
+<li class="case">
+<p class="figure">53%<small data-i18n="t21">of players played less while the averages went up</small></p>
+<div>
+<h3 data-i18n="t22">Did the promo work?</h3>
+<p class="body" data-i18n="t23">The averages said our seasonal promo was a win, and the median said otherwise. When I split the players, 53% of them had played less during the promo and all the growth came from the rest. One segment responded far better than the others, and only one player in five wagered the bonus through to the end. The CRM team got specific changes to wagering terms and targeting for the next campaign.</p>
+</div>
+</li>
+<li class="case">
+<p class="figure">+53%<small data-i18n="t24">average bet during the tournament</small></p>
+<div>
+<h3 data-i18n="t25">What a tournament is for</h3>
+<p class="body" data-i18n="t26">The obvious comparison, three months before against one month of tournament, gave misleading numbers. I rebuilt it on monthly averages and the conclusions changed. The same players raised their average bet by 53%, and 48 of the top 50 were players we already had. My advice to the team was to judge tournaments as a retention tool.</p>
+</div>
+</li>
+<li class="case">
+<p class="figure"><span data-i18n="day">1 day</span><small data-i18n="t27">from ticket to corrected history</small></p>
+<div>
+<h3 data-i18n="t28">Why two reports disagree</h3>
+<p class="body" data-i18n="t29">Bonus cost in one of our reports didn't match the finance numbers. Within a day I had found both causes, fixed the calculation and recalculated the full history, and the figures matched for every brand. Another time two reports disagreed on NGR. That one came down to two definitions of the same metric, so I got the business to agree on one.</p>
+</div>
+</li>
+</ul>
+</div>
+</section>
+<!-- FEATURED ANALYSIS -->
+<section class="section feature" id="analysis">
+<div class="wrap">
+<div>
+<h2 data-i18n="t30">A 38% gap, traced in one day</h2>
+<p class="meta" data-i18n="t31">Deposit reconciliation, 2026</p>
+</div>
+<div>
+<p class="figure">38%</p>
+<p class="story" data-i18n="t33">A report was showing 38% fewer deposits than the platform itself. I found the cause the same day: a test-user filter was too broad and was cutting out real players.</p>
+</div>
+</div>
+</section>
+<!-- ENGINEERING -->
+<section class="section" id="engineering">
+<div class="wrap">
+<h2 data-i18n="t34">The engineering side</h2>
+<ul class="timeline">
+<li><p class="when" data-i18n="t35">AI assistant</p><p class="body" data-i18n="t36">I own the retention part of the semantic layer behind the company's AI assistant. I define how each metric is calculated, agree it with the business and turn it into Snowflake semantic models, so a manager can ask a question and get an answer without waiting for an analyst.</p></li>
+<li><p class="when" data-i18n="t37">Alerts</p><p class="body" data-i18n="t38">I run 30+ automated alerts for VIP and outbound teams on Airflow and Snowflake.</p></li>
+<li><p class="when" data-i18n="t39">Pipelines</p><p class="body" data-i18n="t40">I cut one report's refresh from two hours to 15 minutes and another's by 70%, and found a bug that was double-counting deposits while I was in there.</p></li>
+<li><p class="when" data-i18n="t41">Reporting</p><p class="body" data-i18n="t42">I moved three core reports onto the data warehouse.</p></li>
+</ul>
+</div>
+</section>
+<!-- EXPERIENCE + EDUCATION + SKILLS -->
+<section class="section" id="experience" style="padding-top:0">
+<div class="wrap">
+<h2 data-i18n="t43">Experience</h2>
+<ol class="timeline">
+<li><p class="when" data-i18n="t44">2025 to now</p><div><h3 data-i18n="t45">Data Analyst</h3><p class="org" data-i18n="t46">Multi-brand iGaming operator. Retention, VIP and CRM analytics on Snowflake, Airflow and Tableau.</p></div></li>
+<li><p class="when" data-i18n="t47">2024 to 2025</p><div><h3 data-i18n="t48">International betting and gaming company</h3></div></li>
+</ol>
+<h3 class="subhead" data-i18n="t49">Education</h3>
+<ul class="timeline">
+<li><p class="when" data-i18n="t50">Dnipro University of Technology</p><p class="body" data-i18n="t51">Master's degree.</p></li>
+<li><p class="when">Hillel IT School</p><p class="body" data-i18n="t53">Data Analytics Pro course, finished first in my group.</p></li>
+<li><p class="when">DataCamp</p><p class="body" data-i18n="t55">Worked through the data analytics courses.</p></li>
+</ul>
+<ul aria-label="Skills" class="skills">
+<li>SQL</li><li>Snowflake</li><li>Apache Airflow</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Git</li><li>Customer.io</li><li>Jira</li>
+</ul>
+</div>
+</section>
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+<div class="wrap">
+<h2 data-i18n="t66">Get in touch</h2>
+<p data-i18n="t67" style="margin-top:1rem;max-width:34rem">Open to data analyst and analytics engineer roles in iGaming, remote or with relocation.</p>
+<ul>
+<li><a href="mailto:vicktoria.cherevko@gmail.com">Email <span>vicktoria.cherevko@gmail.com</span></a></li>
+<li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" rel="noopener" target="_blank">LinkedIn <span>viktoriia-cherevko</span></a></li>
+<li><a href="https://github.com/ViktoriiaCherevko" rel="noopener" target="_blank">GitHub <span>ViktoriiaCherevko</span></a></li>
+</ul>
+</div>
+</section>
 </main>
-
 <footer>
-  <div class="wrap">© 2026 Viktoriia Cherevko</div>
+<div class="wrap">© 2026 Viktoriia Cherevko</div>
 </footer>
-
+<script>
+(function () {
+  var T = {"uk": {"t1": "Кейси", "t2": "Аналіз", "t3": "Інженерія", "t4": "Досвід", "t5": "Контакти", "t6": "Аналітик даних", "t7": "Знаходжу те, що змінює рішення, і доводжу це до продакшену", "t8": "Я аналітик даних в iGaming. VIP-, CRM- та outbound-команди понад десятка казино-брендів на трьох платформах приходять до мене з трьома типами питань: чи спрацювало, чому не сходяться цифри і що робити далі. Я відповідаю на них, а потім перетворюю відповідь на те, що команда відкриває щоранку: звіт у Tableau, вітрину даних або алерт у Slack.", "t9": "Завантажити CV", "t13": "брендів на 3 платформах", "t15": "розрив у депозитах у звітності, причину знайдено за день", "t16": "15 хв", "t17": "оновлення звіту замість 2 годин", "t19": "автоматичних алертів у продакшені", "t20": "Вибрані кейси", "t21": "гравців грали менше, поки середні зростали", "t22": "Чи спрацювало промо?", "t23": "Середні показували, що сезонне промо вдалося, а медіана казала інше. Коли я розділила гравців, виявилося, що 53% з них під час промо грали менше, а все зростання дала решта. Один сегмент відгукнувся значно краще за інших, і лише кожен п'ятий гравець відіграв бонус до кінця. CRM-команда отримала конкретні зміни до умов відіграшу та таргетингу наступної кампанії.", "t24": "середня ставка під час турніру", "t25": "Для чого потрібен турнір", "t26": "Очевидне порівняння, три місяці до турніру проти одного місяця турніру, давало оманливі цифри. Я перебудувала його на середньомісячні значення, і висновки змінилися. Ті самі гравці підняли середню ставку на 53%, а 48 із топ-50 були гравцями, які в нас уже були. Моя порада команді: оцінювати турніри як інструмент утримання.", "t27": "від заявки до виправленої історії", "t28": "Чому два звіти не сходяться", "t29": "Bonus cost в одному з наших звітів не збігався з фінансовими цифрами. За день я знайшла обидві причини, виправила розрахунок і перерахувала всю історію, після чого цифри зійшлися по кожному бренду. Іншого разу два звіти розходилися по NGR. Там усе звелося до двох визначень однієї метрики, тож я домовилася з бізнесом про одне.", "t30": "Розрив у 38%, причину знайдено за день", "t31": "Звірка депозитів, 2026", "t33": "Звіт показував на 38% менше депозитів, ніж сама платформа. Причину я знайшла того ж дня: фільтр тестових користувачів був надто широким і відсікав реальних гравців.", "t34": "Інженерна частина", "t35": "AI-асистент", "t36": "Я відповідаю за retention-частину семантичного шару, на якому працює AI-асистент компанії. Визначаю, як рахується кожна метрика, погоджую це з бізнесом і перетворюю на семантичні моделі Snowflake, щоб менеджер міг поставити питання й отримати відповідь, не чекаючи на аналітика.", "t37": "Алерти", "t38": "Веду 30+ автоматичних алертів для VIP- та outbound-команд на Airflow і Snowflake.", "t39": "Пайплайни", "t40": "Скоротила оновлення одного звіту з двох годин до 15 хвилин, а іншого на 70%, і заодно знайшла баг, який задвоював депозити.", "t41": "Звітність", "t42": "Перевела три ключові звіти на сховище даних.", "t43": "Досвід", "t44": "з 2025 року", "t45": "Аналітик даних", "t46": "Мультибрендовий iGaming-оператор. Retention-, VIP- та CRM-аналітика на Snowflake, Airflow і Tableau.", "t47": "2024–2025", "t48": "Міжнародна компанія у сфері беттингу та гемблінгу", "t49": "Освіта", "t50": "НТУ «Дніпровська політехніка»", "t51": "Магістерський ступінь.", "t53": "Курс Data Analytics Pro, перше місце в групі.", "t55": "Пройшла курси з аналітики даних.", "t66": "Напишіть мені", "t67": "Відкрита до позицій data analyst та analytics engineer в iGaming, віддалено або з релокацією.", "day": "1 день"}, "pl": {"t1": "Projekty", "t2": "Analiza", "t3": "Inżynieria", "t4": "Doświadczenie", "t5": "Kontakt", "t6": "Analityczka danych", "t7": "Znajduję to, co zmienia decyzję, a potem to wdrażam", "t8": "Jestem analityczką danych w iGamingu. Zespoły VIP, CRM i outbound z kilkunastu marek kasynowych na trzech platformach przychodzą do mnie z trzema rodzajami pytań: czy to zadziałało, dlaczego liczby się nie zgadzają i co robimy dalej. Odpowiadam na nie, a potem zamieniam odpowiedź w coś, co zespół otwiera każdego ranka: raport w Tableau, data mart albo alert na Slacku.", "t9": "Pobierz CV", "t13": "marek na 3 platformach", "t15": "luka w raportowanych depozytach, przyczyna znaleziona w jeden dzień", "t16": "15 min", "t17": "odświeżanie raportu zamiast 2 godzin", "t19": "automatycznych alertów na produkcji", "t20": "Wybrane case'y", "t21": "graczy grało mniej, choć średnie rosły", "t22": "Czy promocja zadziałała?", "t23": "Średnie mówiły, że sezonowa promocja była sukcesem, a mediana mówiła co innego. Gdy podzieliłam graczy, okazało się, że 53% z nich grało w czasie promocji mniej, a cały wzrost pochodził od pozostałych. Jeden segment zareagował znacznie lepiej niż inne, a tylko co piąty gracz obrócił bonus do końca. Zespół CRM dostał konkretne zmiany w warunkach obrotu i targetowaniu kolejnej kampanii.", "t24": "średnia stawka w czasie turnieju", "t25": "Do czego służy turniej", "t26": "Oczywiste porównanie, trzy miesiące przed turniejem z jednym miesiącem turnieju, dawało mylące liczby. Przebudowałam je na średnie miesięczne i wnioski się zmieniły. Ci sami gracze podnieśli średnią stawkę o 53%, a 48 z 50 najlepszych to gracze, których już mieliśmy. Poradziłam zespołowi, żeby oceniał turnieje jako narzędzie retencji.", "t27": "od zgłoszenia do poprawionej historii", "t28": "Dlaczego dwa raporty się różnią", "t29": "Koszt bonusów w jednym z naszych raportów nie zgadzał się z liczbami finansów. W ciągu dnia znalazłam obie przyczyny, poprawiłam obliczenia i przeliczyłam całą historię, po czym liczby zgodziły się dla każdej marki. Innym razem dwa raporty różniły się w NGR. Okazało się, że to dwie definicje tej samej metryki, więc uzgodniłam z biznesem jedną.", "t30": "Luka 38%, przyczyna znaleziona w jeden dzień", "t31": "Rekoncyliacja depozytów, 2026", "t33": "Raport pokazywał o 38% mniej depozytów niż sama platforma. Przyczynę znalazłam tego samego dnia: filtr użytkowników testowych był zbyt szeroki i odcinał prawdziwych graczy.", "t34": "Od strony inżynierskiej", "t35": "Asystent AI", "t36": "Odpowiadam za część retencyjną warstwy semantycznej, na której działa firmowy asystent AI. Definiuję sposób liczenia każdej metryki, uzgadniam go z biznesem i zamieniam w modele semantyczne Snowflake, żeby menedżer mógł zadać pytanie i dostać odpowiedź bez czekania na analityka.", "t37": "Alerty", "t38": "Prowadzę ponad 30 automatycznych alertów dla zespołów VIP i outbound na Airflow i Snowflake.", "t39": "Pipeline'y", "t40": "Skróciłam odświeżanie jednego raportu z dwóch godzin do 15 minut, a innego o 70%, i przy okazji znalazłam błąd, który podwójnie liczył depozyty.", "t41": "Raportowanie", "t42": "Przeniosłam trzy kluczowe raporty do hurtowni danych.", "t43": "Doświadczenie", "t44": "od 2025", "t45": "Analityczka danych", "t46": "Wielomarkowy operator iGaming. Analityka retencji, VIP i CRM na Snowflake, Airflow i Tableau.", "t47": "2024–2025", "t48": "Międzynarodowa firma bukmacherska i gamingowa", "t49": "Wykształcenie", "t50": "Dnipro University of Technology", "t51": "Tytuł magistra.", "t53": "Kurs Data Analytics Pro, pierwsze miejsce w grupie.", "t55": "Ukończone kursy z analityki danych.", "t66": "Napisz do mnie", "t67": "Jestem otwarta na stanowiska data analyst i analytics engineer w iGamingu, zdalnie lub z relokacją.", "day": "1 dzień"}, "de": {"t1": "Projekte", "t2": "Analyse", "t3": "Engineering", "t4": "Erfahrung", "t5": "Kontakt", "t6": "Data Analyst", "t7": "Ich finde, was die Entscheidung ändert, und bringe es in Produktion", "t8": "Ich bin Datenanalystin im iGaming. VIP-, CRM- und Outbound-Teams von mehr als einem Dutzend Casino-Marken auf drei Plattformen kommen mit drei Arten von Fragen zu mir: Hat es funktioniert, warum stimmen die Zahlen nicht überein und was machen wir als Nächstes. Ich beantworte sie und baue die Antwort dann in etwas ein, das das Team jeden Morgen öffnet: einen Tableau-Report, einen Data Mart oder einen Slack-Alert.", "t9": "CV herunterladen", "t13": "Marken auf 3 Plattformen", "t15": "Lücke bei den Einzahlungen im Reporting, Ursache an einem Tag gefunden", "t16": "15 Min.", "t17": "Report-Aktualisierung statt 2 Stunden", "t19": "automatisierte Alerts in Produktion", "t20": "Ausgewählte Projekte", "t21": "der Spieler spielten weniger, während die Durchschnittswerte stiegen", "t22": "Hat die Promo funktioniert?", "t23": "Die Durchschnittswerte sagten, unsere saisonale Promo sei ein Erfolg, der Median sagte etwas anderes. Als ich die Spieler aufteilte, hatten 53 % von ihnen während der Promo weniger gespielt, und das gesamte Wachstum kam vom Rest. Ein Segment reagierte deutlich besser als die anderen, und nur jeder fünfte Spieler setzte den Bonus vollständig um. Das CRM-Team bekam konkrete Änderungen an Umsatzbedingungen und Targeting für die nächste Kampagne.", "t24": "durchschnittlicher Einsatz während des Turniers", "t25": "Wofür ein Turnier gut ist", "t26": "Der naheliegende Vergleich, drei Monate vorher gegen einen Monat Turnier, lieferte irreführende Zahlen. Ich habe ihn auf Monatsdurchschnitte umgebaut, und die Schlussfolgerungen änderten sich. Dieselben Spieler erhöhten ihren durchschnittlichen Einsatz um 53 %, und 48 der Top 50 waren Spieler, die wir bereits hatten. Mein Rat an das Team: Turniere als Retention-Instrument bewerten.", "t27": "vom Ticket bis zur korrigierten Historie", "t28": "Warum zwei Reports nicht übereinstimmen", "t29": "Die Bonuskosten in einem unserer Reports passten nicht zu den Finanzzahlen. Innerhalb eines Tages hatte ich beide Ursachen gefunden, die Berechnung korrigiert und die gesamte Historie neu berechnet, danach stimmten die Zahlen für jede Marke. Ein anderes Mal wichen zwei Reports beim NGR voneinander ab. Dahinter steckten zwei Definitionen derselben Kennzahl, also habe ich mit den Fachbereichen eine einzige abgestimmt.", "t30": "38 % Lücke, Ursache an einem Tag gefunden", "t31": "Abgleich der Einzahlungen, 2026", "t33": "Ein Report zeigte 38 % weniger Einzahlungen als die Plattform selbst. Die Ursache fand ich noch am selben Tag: Ein Filter für Testnutzer war zu breit und schloss echte Spieler aus.", "t34": "Die Engineering-Seite", "t35": "KI-Assistent", "t36": "Ich verantworte den Retention-Teil der semantischen Schicht hinter dem KI-Assistenten des Unternehmens. Ich lege fest, wie jede Kennzahl berechnet wird, stimme das mit den Fachbereichen ab und überführe es in semantische Modelle in Snowflake, damit ein Manager eine Frage stellen und eine Antwort bekommen kann, ohne auf einen Analysten zu warten.", "t37": "Alerts", "t38": "Ich betreibe über 30 automatisierte Alerts für VIP- und Outbound-Teams auf Airflow und Snowflake.", "t39": "Pipelines", "t40": "Ich habe die Aktualisierung eines Reports von zwei Stunden auf 15 Minuten verkürzt und die eines anderen um 70 %, und dabei einen Fehler gefunden, der Einzahlungen doppelt zählte.", "t41": "Reporting", "t42": "Ich habe drei zentrale Reports ins Data Warehouse überführt.", "t43": "Erfahrung", "t44": "seit 2025", "t45": "Data Analyst", "t46": "iGaming-Betreiber mit mehreren Marken. Retention-, VIP- und CRM-Analytik auf Snowflake, Airflow und Tableau.", "t47": "2024–2025", "t48": "Internationales Wett- und Glücksspielunternehmen", "t49": "Ausbildung", "t50": "Dnipro University of Technology", "t51": "Masterabschluss.", "t53": "Kurs Data Analytics Pro, als Beste der Gruppe abgeschlossen.", "t55": "Kurse in Datenanalyse absolviert.", "t66": "Kontakt aufnehmen", "t67": "Offen für Positionen als Data Analyst und Analytics Engineer im iGaming, remote oder mit Relocation.", "day": "1 Tag"}};
+  var nodes = document.querySelectorAll('[data-i18n]');
+  var EN = {};
+  nodes.forEach(function (n) { EN[n.dataset.i18n] = n.textContent; });
+  var buttons = document.querySelectorAll('.lang button');
+  function apply(lang) {
+    if (lang !== 'en' && !T[lang]) lang = 'en';
+    nodes.forEach(function (n) {
+      var k = n.dataset.i18n;
+      n.textContent = lang === 'en' ? EN[k] : (T[lang][k] || EN[k]);
+    });
+    document.documentElement.lang = lang;
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      apply(b.dataset.lang);
+      try { localStorage.setItem('lang', b.dataset.lang); } catch (e) {}
+    });
+  });
+  var start = new URLSearchParams(location.search).get('lang');
+  if (!start) { try { start = localStorage.getItem('lang'); } catch (e) {} }
+  if (start && start !== 'en') apply(start);
+})();
+</script>
 </body>
 </html>
