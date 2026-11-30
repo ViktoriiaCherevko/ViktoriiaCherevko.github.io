@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Viktoriia Cherevko, Data Analyst</title>
-<meta name="description" content="Viktoriia Cherevko, data analyst. Selected work, dashboards and experience.">
+<meta name="description" content="Viktoriia Cherevko, data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Viktoriia Cherevko, Data Analyst">
+<meta property="og:description" content="Data analyst in iGaming. Promo and tournament analysis, data reconciliation and reporting pipelines.">
+<meta property="og:url" content="https://viktoriiacherevko.github.io/">
+<meta property="og:image" content="https://viktoriiacherevko.github.io/photo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -46,6 +51,8 @@
     border-radius: 4px;
   }
   h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.05; margin: 0; }
+  /* Cormorant defaults to old-style figures; stats read better with lining ones */
+  h1, h2, h3, .figure, .stats dd, .brand { font-variant-numeric: lining-nums; }
   p { margin: 0; }
 
   .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
@@ -76,7 +83,7 @@
     align-items: end;
     padding-block: clamp(3.5rem, 9vw, 7rem) clamp(2.5rem, 6vw, 4rem);
   }
-  .hero h1 { font-size: clamp(3rem, 8.2vw, 6.25rem); letter-spacing: -0.015em; }
+  .hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.6rem); letter-spacing: -0.015em; }
   .hero .role { font-size: 1.125rem; font-weight: 600; color: var(--olive); margin-bottom: 1.25rem; }
   .hero .intro { max-width: 34rem; margin-top: 1.5rem; font-size: 1.15rem; }
 
@@ -91,26 +98,13 @@
   .links .primary a:hover { background: var(--olive-ink); border-color: var(--olive-ink); }
 
   .portrait {
-    aspect-ratio: 4 / 5;
+    width: 100%; height: auto;
+    aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%;
     border-radius: 12rem 12rem 1.25rem 1.25rem; /* arch, like a window in the wall */
-    background: linear-gradient(170deg, #b9c3c9 0%, #e3c9a0 55%, var(--sand) 100%);
-    display: grid; place-items: end center;
-    padding: 1.5rem; text-align: center; font-size: 0.9rem; color: var(--olive-ink);
+    background: var(--sand);
   }
 
-  /* Olive branch shadow falling across the wall: the one decorative move on the page */
-  .branch {
-    position: absolute; top: -6%; right: -8%;
-    width: min(62vw, 46rem); height: auto;
-    pointer-events: none;
-    filter: blur(7px);
-    opacity: 0.22;
-    transform-origin: 100% 0;
-    animation: sway 11s ease-in-out infinite alternate;
-  }
-  @keyframes sway { from { transform: rotate(-1.6deg); } to { transform: rotate(1.8deg); } }
   @media (prefers-reduced-motion: reduce) {
-    .branch { animation: none; }
     html { scroll-behavior: auto; }
   }
 
@@ -141,28 +135,13 @@
   .case p.body { max-width: 40rem; }
   .also { margin-top: 1.5rem; max-width: 44rem; }
 
-  /* Dashboards */
-  .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.25rem, 3vw, 2.25rem); }
-  .shot figure { margin: 0; }
-  .frame {
-    aspect-ratio: 16 / 10; border-radius: 1rem;
-    background: var(--plaster-light);
-    border: 1px solid var(--sand);
-    display: grid; place-items: center; font-size: 0.9rem; color: var(--muted);
-  }
-  .shot figcaption { margin-top: 0.9rem; font-family: var(--display); font-style: italic; font-size: 1.3rem; line-height: 1.25; }
-  .textlink { display: inline-block; margin-top: 0.5rem; font-weight: 600; color: var(--olive); text-underline-offset: 0.25em; text-decoration-thickness: 1.5px; }
-  .textlink:hover { color: var(--terracotta); }
-
-  /* Feature: one deep-dive analysis on a darker olive band */
+  /* Feature: one investigation on a darker olive band */
   .feature { background: var(--olive-ink); color: var(--plaster-light); }
-  .feature .ph, .feature .meta { color: #cdbf95; }
-  .feature .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4rem); align-items: center; }
-  .feature h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
-  .feature .figure { font-family: var(--display); font-size: clamp(3.4rem, 7vw, 5.25rem); font-weight: 600; line-height: 1; color: var(--lemon); margin: 1.5rem 0 0.4rem; }
-  .feature .frame { background: #3a3f20; border-color: #555b30; color: #cdbf95; }
-  .feature .textlink { color: var(--lemon); margin-top: 1.5rem; }
-  .feature .textlink:hover { color: var(--plaster-light); }
+  .feature .meta { color: #cdbf95; margin-top: 0.6rem; }
+  .feature .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: end; }
+  .feature h2 { font-size: clamp(2.4rem, 5.4vw, 3.8rem); }
+  .feature .figure { font-family: var(--display); font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 600; line-height: 0.9; color: var(--lemon); margin-bottom: 1rem; }
+  .feature .story { max-width: 30rem; font-size: 1.15rem; }
 
   /* Experience: a real sequence, so it gets a timeline */
   .timeline { list-style: none; margin: 0; padding: 0; }
@@ -174,6 +153,12 @@
   .timeline .when { font-weight: 600; color: var(--olive); }
   .timeline h3 { font-size: 1.65rem; }
   .timeline .org { color: var(--muted); margin-top: 0.2rem; }
+
+  .timeline .body { max-width: 42rem; }
+  .timeline .ph { color: var(--muted); font-weight: 400; }
+  .subhead { font-size: 1.9rem; margin: 3rem 0 1rem; }
+  .section > .wrap > h2 + ul, .section > .wrap > h2 + ol { margin-top: 2rem; }
+  .case h3 + .body { margin-top: 0.7rem; }
 
   /* Skills */
   .skills { list-style: none; display: flex; flex-wrap: wrap; gap: 0.55rem; margin: 2.5rem 0 0; padding: 0; }
@@ -198,12 +183,11 @@
     .nav ul { gap: 0.8rem; width: 100%; }
     .nav li a { font-size: 0.85rem; }
     .portrait { max-width: 18rem; }
-    .branch { width: 95vw; opacity: 0.16; }
     .stats dl { grid-template-columns: repeat(2, 1fr); }
     .stats div:nth-child(3) { padding-left: 0; border-left: 0; }
     .stats div:nth-child(n+3) { border-top: 1px solid var(--sand); }
     .case, .timeline li { grid-template-columns: 1fr; gap: 0.75rem; }
-    .shots, .feature .wrap, .contact ul { grid-template-columns: 1fr; }
+    .feature .wrap, .contact ul { grid-template-columns: 1fr; align-items: start; }
   }
 </style>
 </head>
@@ -215,8 +199,8 @@
     <nav aria-label="Sections">
       <ul>
         <li><a href="#work">Work</a></li>
-        <li><a href="#dashboards">Dashboards</a></li>
         <li><a href="#analysis">Analysis</a></li>
+        <li><a href="#engineering">Engineering</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -228,51 +212,26 @@
 
   <!-- HERO -->
   <section class="hero">
-    <svg class="branch" viewBox="0 0 600 420" aria-hidden="true" fill="#2c3017">
-      <path d="M600 10 C470 60 330 120 150 300" stroke="#2c3017" stroke-width="5" fill="none"/>
-      <path d="M560 26 C500 40 300 180 250 290" stroke="#2c3017" stroke-width="3" fill="none"/>
-      <g>
-        <ellipse cx="520" cy="70" rx="46" ry="9" transform="rotate(38 520 70)"/>
-        <ellipse cx="470" cy="38" rx="44" ry="8" transform="rotate(-28 470 38)"/>
-        <ellipse cx="440" cy="118" rx="50" ry="9" transform="rotate(52 440 118)"/>
-        <ellipse cx="395" cy="78" rx="46" ry="8" transform="rotate(-18 395 78)"/>
-        <ellipse cx="360" cy="170" rx="52" ry="9" transform="rotate(58 360 170)"/>
-        <ellipse cx="318" cy="124" rx="48" ry="8" transform="rotate(-12 318 124)"/>
-        <ellipse cx="290" cy="226" rx="52" ry="9" transform="rotate(62 290 226)"/>
-        <ellipse cx="238" cy="176" rx="50" ry="8" transform="rotate(-6 238 176)"/>
-        <ellipse cx="226" cy="282" rx="50" ry="9" transform="rotate(66 226 282)"/>
-        <ellipse cx="170" cy="236" rx="48" ry="8" transform="rotate(4 170 236)"/>
-        <ellipse cx="150" cy="330" rx="46" ry="8" transform="rotate(70 150 330)"/>
-        <ellipse cx="480" cy="170" rx="44" ry="8" transform="rotate(74 480 170)"/>
-        <ellipse cx="400" cy="240" rx="46" ry="8" transform="rotate(80 400 240)"/>
-        <ellipse cx="330" cy="300" rx="44" ry="8" transform="rotate(84 330 300)"/>
-        <circle cx="352" cy="214" r="10"/>
-        <circle cx="262" cy="262" r="9"/>
-      </g>
-    </svg>
-
     <div class="wrap hero-grid">
       <div>
         <p class="role">Data Analyst</p>
-        <h1>Headline goes here in one clear line</h1>
-        <p class="intro ph">Intro placeholder. Two or three sentences on who I am, what kind of data I work with and what the business gets out of it.</p>
+        <h1>I find what changes the decision, then I ship it</h1>
+        <p class="intro">I'm a data analyst in iGaming. VIP, CRM and outbound teams at more than a dozen casino brands on three platforms come to me with three kinds of questions: did it work, why don't these numbers match, and what do we do next. I answer them, and then I build the answer into something they can open every morning: a Tableau report, a data mart or a Slack alert.</p>
         <ul class="links">
-          <li class="primary"><a href="#">Download CV</a></li>
-          <li><a href="#">LinkedIn</a></li>
-          <li><a href="#">Tableau Public</a></li>
-          <li><a href="https://github.com/ViktoriiaCherevko">GitHub</a></li>
+          <li class="primary"><a href="https://www.linkedin.com/in/viktoriia-cherevko/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/ViktoriiaCherevko" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
-      <div class="portrait" role="img" aria-label="Portrait placeholder">Portrait photo</div>
+      <img class="portrait" src="photo.jpg" alt="Viktoriia Cherevko" width="683" height="854">
     </div>
 
     <div class="wrap" style="position:relative">
       <div class="stats">
         <dl>
-          <div><dd>00</dd><dt>Stat one, short caption</dt></div>
-          <div><dd>00</dd><dt>Stat two, short caption</dt></div>
-          <div><dd>00</dd><dt>Stat three, short caption</dt></div>
-          <div><dd>00</dd><dt>Stat four, short caption</dt></div>
+          <div><dd>12+</dd><dt>brands on 3 platforms</dt></div>
+          <div><dd>38%</dd><dt>gap in reported deposits, traced in a day</dt></div>
+          <div><dd>15 min</dd><dt>report refresh, down from 2 hours</dt></div>
+          <div><dd>30+</dd><dt>automated alerts in production</dt></div>
         </dl>
       </div>
     </div>
@@ -282,58 +241,29 @@
   <section class="section" id="work">
     <div class="wrap">
       <h2>Selected work</h2>
-      <p class="lede ph">One line on what these three cases have in common.</p>
       <ul class="cases">
         <li class="case">
-          <p class="figure">00<small>what the number measures</small></p>
+          <p class="figure">53%<small>of players played less while the averages went up</small></p>
           <div>
-            <h3>Case one title</h3>
-            <p class="meta">Industry, year</p>
-            <p class="body ph">Case description placeholder. The problem, what I built, and what changed for the team afterwards.</p>
+            <h3>Did the promo work?</h3>
+            <p class="body">The averages said our seasonal promo was a win, and the median said otherwise. When I split the players, 53% of them had played less during the promo and all the growth came from the rest. One segment responded far better than the others, and only one player in five wagered the bonus through to the end. The CRM team got specific changes to wagering terms and targeting for the next campaign.</p>
           </div>
         </li>
         <li class="case">
-          <p class="figure">00<small>what the number measures</small></p>
+          <p class="figure">+53%<small>average bet during the tournament</small></p>
           <div>
-            <h3>Case two title</h3>
-            <p class="meta">Industry, year</p>
-            <p class="body ph">Case description placeholder. The problem, what I built, and what changed for the team afterwards.</p>
+            <h3>What a tournament is for</h3>
+            <p class="body">The obvious comparison, three months before against one month of tournament, gave misleading numbers. I rebuilt it on monthly averages and the conclusions changed. The same players raised their average bet by 53%, and 48 of the top 50 were players we already had. My advice to the team was to judge tournaments as a retention tool.</p>
           </div>
         </li>
         <li class="case">
-          <p class="figure">00<small>what the number measures</small></p>
+          <p class="figure">1 day<small>from ticket to corrected history</small></p>
           <div>
-            <h3>Case three title</h3>
-            <p class="meta">Industry, year</p>
-            <p class="body ph">Case description placeholder. The problem, what I built, and what changed for the team afterwards.</p>
+            <h3>Why two reports disagree</h3>
+            <p class="body">Bonus cost in one of our reports didn't match the finance numbers. Within a day I had found both causes, fixed the calculation and recalculated the full history, and the figures matched for every brand. Another time two reports disagreed on NGR. That one came down to two definitions of the same metric, so I got the business to agree on one.</p>
           </div>
         </li>
       </ul>
-      <p class="also ph">Also: smaller project one, smaller project two, smaller project three.</p>
-    </div>
-  </section>
-
-  <!-- DASHBOARDS -->
-  <section class="section" id="dashboards" style="padding-top:0">
-    <div class="wrap">
-      <h2>Dashboards</h2>
-      <p class="lede ph">One line on where these live and who uses them.</p>
-      <div class="shots">
-        <div class="shot">
-          <figure>
-            <div class="frame">Dashboard screenshot</div>
-            <figcaption>Dashboard one, what question it answers</figcaption>
-          </figure>
-          <a class="textlink" href="#">Open on Tableau Public</a>
-        </div>
-        <div class="shot">
-          <figure>
-            <div class="frame">Dashboard screenshot</div>
-            <figcaption>Dashboard two, what question it answers</figcaption>
-          </figure>
-          <a class="textlink" href="#">Open on Tableau Public</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -341,29 +271,47 @@
   <section class="section feature" id="analysis">
     <div class="wrap">
       <div>
-        <h2>Analysis title</h2>
-        <p class="meta">Data source, year</p>
-        <p class="figure">00</p>
-        <p class="ph">Key finding placeholder. One or two sentences on the result and why it matters.</p>
-        <a class="textlink" href="#">Read the analysis step by step</a>
+        <h2>A 38% gap, traced in one day</h2>
+        <p class="meta">Deposit reconciliation, 2026</p>
       </div>
-      <div class="frame">Chart image</div>
+      <div>
+        <p class="figure">38%</p>
+        <p class="story">A report was showing 38% fewer deposits than the platform itself. I found the cause the same day: a test-user filter was too broad and was cutting out real players.</p>
+      </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE + SKILLS -->
-  <section class="section" id="experience">
+  <!-- ENGINEERING -->
+  <section class="section" id="engineering">
+    <div class="wrap">
+      <h2>The engineering side</h2>
+      <ul class="timeline">
+        <li><p class="when">AI assistant</p><p class="body">I own the retention part of the semantic layer behind the company's AI assistant. I define how each metric is calculated, agree it with the business and turn it into Snowflake semantic models, so a manager can ask a question and get an answer without waiting for an analyst.</p></li>
+        <li><p class="when">Alerts</p><p class="body">I run 30+ automated alerts for VIP and outbound teams on Airflow and Snowflake.</p></li>
+        <li><p class="when">Pipelines</p><p class="body">I cut one report's refresh from two hours to 15 minutes and another's by 70%, and found a bug that was double-counting deposits while I was in there.</p></li>
+        <li><p class="when">Reporting</p><p class="body">I moved three core reports onto the data warehouse.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE + EDUCATION + SKILLS -->
+  <section class="section" id="experience" style="padding-top:0">
     <div class="wrap">
       <h2>Experience</h2>
-      <p class="lede ph">Optional one-line summary of the path so far.</p>
       <ol class="timeline">
-        <li><p class="when">Year to now</p><div><h3>Role title</h3><p class="org">Company, location</p></div></li>
-        <li><p class="when">Year to year</p><div><h3>Role title</h3><p class="org">Company, location</p></div></li>
-        <li><p class="when">Year to year</p><div><h3>Role title</h3><p class="org">Company, location</p></div></li>
-        <li><p class="when">Year to year</p><div><h3>Degree</h3><p class="org">University</p></div></li>
+        <li><p class="when">2025 to now</p><div><h3>Data Analyst</h3><p class="org">Multi-brand iGaming operator. Retention, VIP and CRM analytics on Snowflake, Airflow and Tableau.</p></div></li>
+        <li><p class="when">1.5 years</p><div><h3>International betting and gaming company</h3></div></li>
       </ol>
+
+      <h3 class="subhead">Education</h3>
+      <ul class="timeline">
+        <li><p class="when">Dnipro University of Technology</p><p class="body">Master's degree.</p></li>
+        <li><p class="when">Hillel IT School</p><p class="body">Data Analytics Pro course, finished first in my group.</p></li>
+        <li><p class="when">DataCamp</p><p class="body">Worked through the data analytics courses.</p></li>
+      </ul>
+
       <ul class="skills" aria-label="Skills">
-        <li>SQL</li><li>Snowflake</li><li>Airflow</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Skill</li><li>Skill</li>
+        <li>SQL</li><li>Snowflake</li><li>Apache Airflow</li><li>Python</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Git</li><li>Customer.io</li><li>Jira</li>
       </ul>
     </div>
   </section>
@@ -372,12 +320,11 @@
   <section class="section contact" id="contact">
     <div class="wrap">
       <h2>Get in touch</h2>
-      <p class="ph" style="margin-top:1rem;max-width:34rem">One line on what kind of roles or projects I am open to.</p>
+      <p style="margin-top:1rem;max-width:34rem">Open to data analyst and analytics engineer roles in iGaming, remote or with relocation.</p>
       <ul>
-        <li><a href="#">Email <span>address goes here</span></a></li>
-        <li><a href="#">LinkedIn <span>profile link</span></a></li>
-        <li><a href="#">Tableau Public <span>profile link</span></a></li>
-        <li><a href="https://github.com/ViktoriiaCherevko">GitHub <span>ViktoriiaCherevko</span></a></li>
+        <li><a href="mailto:vicktoria.cherevko@gmail.com">Email <span>vicktoria.cherevko@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/viktoriia-cherevko/" target="_blank" rel="noopener">LinkedIn <span>viktoriia-cherevko</span></a></li>
+        <li><a href="https://github.com/ViktoriiaCherevko" target="_blank" rel="noopener">GitHub <span>ViktoriiaCherevko</span></a></li>
       </ul>
     </div>
   </section>
@@ -385,7 +332,7 @@
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Viktoriia Cherevko. Draft layout, content in progress.</div>
+  <div class="wrap">© 2026 Viktoriia Cherevko</div>
 </footer>
 
 </body>
